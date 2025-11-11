@@ -1,0 +1,14 @@
+﻿# Ignore Windows executables and other compiled artifacts
+*.exe
+*.obj
+*.pdb
+*.ilk
+
+# Ignore generic build outputs
+*.o
+*.out
+*.log
+
+# Ignore IDE-specific folders
+.vscode/
+.vs/
